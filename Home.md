@@ -1,4 +1,4 @@
-![Rpi pinout diagram](https://raw.githubusercontent.com/andremiller/rpi-pinout-diagram/master/rpi-pinout-diagram-rendered.png)
+![Rpi pinout diagram](http://lara.click/rpi/RaspberryPiPinouts2.png)
 
 Pin mapping
 ===========
@@ -32,7 +32,7 @@ Pin mapping
 |   25   	|  GND  	|   GND   	|   GND   	|      GND     	|
 |   26   	|  CE1  	|    7    	|    7    	|      11      	|
 
-![Rpi extra pinout diagram](https://www.raspberrypi.org/documentation/usage/gpio-plus-and-raspi2/images/physical-pin-numbers.png)
+![Rpi extra pinout diagram](http://lara.click/rpi/physical-pin-numbers.png)
 
 Extra Pin mapping
 =================
