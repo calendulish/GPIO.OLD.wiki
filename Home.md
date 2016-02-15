@@ -32,6 +32,8 @@ Pin mapping
 |   25   	|  GND  	|   GND   	|   GND   	|      GND     	|
 |   26   	|  CE1  	|    7    	|    7    	|      11      	|
 
+![Rpi extra pinout diagram](https://www.raspberrypi.org/documentation/usage/gpio-plus-and-raspi2/images/physical-pin-numbers.png)
+
 Extra Pin mapping
 =================
 
