@@ -1,3 +1,5 @@
+![Rpi pinout diagram](https://raw.githubusercontent.com/andremiller/rpi-pinout-diagram/master/rpi-pinout-diagram.svg)
+
 Pin mapping
 ===========
 
