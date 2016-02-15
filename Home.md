@@ -32,6 +32,8 @@ Pin mapping
 |   25   	|  GND  	|   GND   	|   GND   	|      GND     	|
 |   26   	|  CE1  	|    7    	|    7    	|      11      	|
 
+----------------------------------------------------------------------
+
 ![Rpi extra pinout diagram](http://lara.click/rpi/physical-pin-numbers.png)
 
 Extra Pin mapping
@@ -53,3 +55,7 @@ Extra Pin mapping
 |   38   	| GPIO28 	|   N/A  	|   20   	|      28      	|
 |   39   	|   GND  	|   N/A  	|   GND  	|      GND     	|
 |   40   	| GPIO29 	|   N/A  	|   21   	|      29      	|
+
+----------------------------------------------------------------------
+
+_Lara Maia <mailto:dev@lara.click> 2016_
